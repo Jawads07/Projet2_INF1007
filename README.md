@@ -33,7 +33,9 @@ Les données retenues couvrent les années 1985 à 2016. Les notes basses sont r
 - `src/entrainer.py` lance l’entraînement, enregistre les figures avec `graphiques.py` et écrit le modèle et ses métadonnées dans `modeles/`.
 - `src/main.py` ouvre la fenêtre Tkinter définie dans `src/interface.py`. Les erreurs de saisie utilisent l’exception de `src/exceptions.py`.
 
-Pour les listes déroulantes, on utilise une fonction `lambda` comme clé de tri pour classer les catégories sans tenir compte des majuscules (chapitre 7). L’équipe travaille en binôme avec Live Share dans VS Code.
+Pour les listes déroulantes, on utilise une fonction `lambda` comme clé de tri pour classer les catégories sans tenir compte des majuscules (chapitre 7). 
+
+L’équipe travaille en binôme avec Live Share dans VS Code et les commits sont fais après chaque étape par une personne.
 
 ## Tests
 
@@ -49,3 +51,5 @@ La couverture globale de `src` est de **58 %**. Les tests portent notamment sur 
 - Lecture du CSV et des colonnes avec pandas. [pandas.read_csv](https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html)
 - Paramètres de l’arbre de régression. [DecisionTreeRegressor](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeRegressor.html)
 - Champs de sélection, onglets et tableau d’historique. [tkinter.ttk](https://docs.python.org/3/library/tkinter.ttk.html)
+- Préparation des colonnes et enchaînement avec l’arbre. [ColumnTransformer et Pipeline](https://scikit-learn.org/stable/modules/compose.html)
+- Affichage de l’histogramme dans la fenêtre Tkinter. [Intégrer Matplotlib dans Tk](https://matplotlib.org/stable/gallery/user_interfaces/embedding_in_tk_sgskip.html)
